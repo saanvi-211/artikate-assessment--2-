@@ -2,6 +2,8 @@
 
 Submission by Saanvi Sarraf.
 
+VIDEO LINK- https://drive.google.com/file/d/1ROptV0G5o7xAcnc7nQb87R2GgfNdzwvQ/view?usp=sharing
+
 Four sections, all attempted. Section 5 (Loom) skipped — ran out of time
 and didn't want to submit a rushed recording, figured a clean written
 submission was the better use of the last hour.
